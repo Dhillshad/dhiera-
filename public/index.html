@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dhièra | Timeless Elegance, Modern Modesty</title>
+  <meta name="description" content="Discover Dhièra: A celebration of feminine elegance and modern modest fashion. Exquisite Kurtis, Co-Ord Sets, Dupattas, and Tunics curated in Surat, Gujarat.">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- ========================================================================= -->
+  <!-- 1. SPLASH SCREEN INTRO                                                    -->
+  <!-- ========================================================================= -->
+  <div id="splash-screen">
+    <div class="splash-content">
+      <div class="splash-logo-container">
+        <!-- SVG Logo with path animation (Identical to Flyer) -->
+        <svg viewBox="0 0 100 100" class="splash-logo-svg" id="splash-logo">
+          <!-- Top and Bottom Serifs on D Stem -->
+          <path class="logo-path serif-top" d="M28,20 L42,20" fill="none" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round"/>
+          <path class="logo-path serif-bottom" d="M28,80 L42,80" fill="none" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- Main D Stem and Curve -->
+          <path class="logo-path stem" d="M35,20 L35,80" fill="none" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round"/>
+          <path class="logo-path curve" d="M35,20 C55,20 70,30 70,50 C70,70 55,80 35,80" fill="none" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- Woman silhouette profile (Refined curve pointing right) -->
+          <path class="logo-path profile" d="M44,32 C50,32 52,35 52,40 C52,42 54,44 55,46 C52,47 53,50 51,51 C53,52 51,54 49,55 C50,57 49,59 47,59 C45,59 43,64 44,70 C45,73 48,76 52,77" fill="none" stroke="#D4AF37" stroke-width="1.8" stroke-linecap="round"/>
+          <!-- Leaf branch on the left -->
+          <path class="logo-path branch" d="M22,70 Q25,48 30,28" fill="none" stroke="#D4AF37" stroke-width="1.2" stroke-linecap="round"/>
+          <!-- Leaves -->
+          <path class="logo-path leaf leaf1" d="M24,42 C26,38 29,36 30,39 C29,42 26,44 24,42 Z" fill="#D4AF37"/>
+          <path class="logo-path leaf leaf2" d="M22,51 C24,47 27,45 28,48 C27,51 24,53 22,51 Z" fill="#D4AF37"/>
+          <path class="logo-path leaf leaf3" d="M20,60 C21,56 24,54 25,57 C24,60 21,62 20,60 Z" fill="#D4AF37"/>
+          <path class="logo-path leaf leaf4" d="M26,32 C28,28 31,26 32,29 C31,32 28,34 26,32 Z" fill="#D4AF37"/>
+        </svg>
+      </div>
+      <h1 class="splash-brand-name">DHIÈRA</h1>
+      <p class="splash-tagline">TIMELESS ELEGANCE • MODERN MODESTY</p>
+      <button class="enter-btn" id="enter-btn">ENTER BOUTIQUE</button>
+    </div>
+  </div>
+
+  <!-- ========================================================================= -->
+  <!-- 2. STICKY HEADER                                                          -->
+  <!-- ========================================================================= -->
+  <header id="main-header">
+    <div class="header-container">
+      <div class="header-left">
+        <button class="menu-toggle-btn" id="menu-toggle-btn" aria-label="Toggle Menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+
+      <div class="header-center">
+        <a href="#" class="header-logo-link">
+          <svg viewBox="0 0 100 100" class="header-logo-svg">
+            <path d="M28,20 L42,20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <path d="M28,80 L42,80" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <path d="M35,20 L35,80" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <path d="M35,20 C55,20 70,30 70,50 C70,70 55,80 35,80" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <path d="M44,32 C50,32 52,35 52,40 C52,42 54,44 55,46 C52,47 53,50 51,51 C53,52 51,54 49,55 C50,57 49,59 47,59 C45,59 43,64 44,70 C45,73 48,76 52,77" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M22,70 Q25,48 30,28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M24,42 C26,38 29,36 30,39 C29,42 26,44 24,42 Z" fill="currentColor"/>
+            <path d="M22,51 C24,47 27,45 28,48 C27,51 24,53 22,51 Z" fill="currentColor"/>
+            <path d="M20,60 C21,56 24,54 25,57 C24,60 21,62 20,60 Z" fill="currentColor"/>
+            <path d="M26,32 C28,28 31,26 32,29 C31,32 28,34 26,32 Z" fill="currentColor"/>
+          </svg>
+          <span class="header-brand-name">DHIÈRA</span>
+        </a>
+      </div>
+
+      <div class="header-right">
+        <!-- Functional search button trigger -->
+        <button id="search-trigger-btn" class="header-icon" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+        <a href="https://wa.me/910000000000" target="_blank" class="header-icon chat-whatsapp" aria-label="WhatsApp Chat"><i class="fa-brands fa-whatsapp"></i></a>
+        <!-- Shopping Cart bag trigger -->
+        <div class="header-bag" id="cart-trigger-btn">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="bag-count">0</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================= -->
+  <!-- SLIDE-DOWN SEARCH INPUT CONTAINER                                        -->
+  <!-- ========================================================================= -->
+  <div id="search-bar-container">
+    <div class="search-inner">
+      <i class="fa-solid fa-magnifying-glass search-icon-input"></i>
+      <input type="text" id="store-search-input" placeholder="Search for designs, codes, kurtis, co-ords, tunics...">
+      <button id="close-search-btn" aria-label="Close Search">&times;</button>
+    </div>
+  </div>
+
+  <!-- ========================================================================= -->
+  <!-- 3. SLIDE OUT SIDEBAR MENU                                                -->
+  <!-- ========================================================================= -->
+  <div id="sidebar-menu-overlay"></div>
+  <aside id="sidebar-menu">
+    <div class="sidebar-header">
+      <button class="close-sidebar-btn" id="close-sidebar-btn" aria-label="Close Menu">&times;</button>
+    </div>
+    <nav class="sidebar-nav">
+      <ul>
+        <li><a href="#" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About Dhièra</a></li>
+        <li class="nav-heading">Collections</li>
+        <li><a href="#collections" data-filter="all" class="nav-link cat-link">All Designs</a></li>
+        <li><a href="#collections" data-filter="kurtis" class="nav-link cat-link">Kurtis</a></li>
+        <li><a href="#collections" data-filter="coords" class="nav-link cat-link">Co-Ord Sets</a></li>
+        <li><a href="#collections" data-filter="tunics" class="nav-link cat-link">Tunics</a></li>
+        <li><a href="#collections" data-filter="daily" class="nav-link cat-link">Daily Wear</a></li>
+        <li><a href="#collections" data-filter="party" class="nav-link cat-link">Party Wear</a></li>
+        <li class="nav-heading">Support</li>
+        <li><a href="https://wa.me/910000000000" target="_blank" class="nav-link"><i class="fa-brands fa-whatsapp"></i> Order on WhatsApp</a></li>
+        <li><a href="https://www.instagram.com/dhiera.in?igsh=MXVkbHgxY2xyd29iYQ%3D%3D&utm_source=qr" target="_blank" class="nav-link"><i class="fa-brands fa-instagram"></i> Follow @dhiera.in</a></li>
+      </ul>
+    </nav>
+    <div class="sidebar-footer">
+      <p>Surat, Gujarat • Shipping Worldwide</p>
+    </div>
+  </aside>
+
+  <!-- ========================================================================= -->
+  <!-- 4. HERO SECTION                                                          -->
+  <!-- ========================================================================= -->
+  <section id="hero">
+    <div class="hero-container">
+      <div class="hero-text-side fade-in-scroll">
+        <span class="hero-subtitle">LADIES FASHION COLLECTION</span>
+        <h2 class="hero-title">Timeless Elegance,<br>Modern Modesty</h2>
+        <p class="hero-description">Curated with love to elevate your everyday silhouette. Beautiful fabrics with traditional craftsmanship crafted for modern women.</p>
+        <div class="hero-actions">
+          <a href="#collections" class="btn btn-navy">View Collection</a>
+          <a href="#about" class="btn btn-outline">Our Story</a>
+        </div>
+      </div>
+      <div class="hero-image-side">
+        <div class="hero-img-wrapper scale-in-scroll">
+          <img src="assets/hero_model.png" alt="Model wearing premium modest navy gown from Dhièra" class="hero-main-img">
+          <!-- Elegant overlay element reminiscent of the wave from flyer -->
+          <div class="hero-wave-accent"></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <a href="#about" class="scroll-arrow"><i class="fa-solid fa-arrow-down-long"></i></a>
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- 5. ABOUT US & VALUE CARD SECTION                                         -->
+  <!-- ========================================================================= -->
+  <section id="about">
+    <div class="about-divider">
+      <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill" fill="#0B192C"></path>
+      </svg>
+    </div>
+    <div class="about-container">
+      <div class="about-header text-center fade-in-scroll">
+        <span class="gold-subtitle">OUR BRAND STORY</span>
+        <h3 class="about-title font-playfair">About Dhièra</h3>
+        <div class="gold-divider">
+          <i class="fa-solid fa-circle-dot"></i>
+        </div>
+        <p class="about-lead">
+          Dhièra is a celebration of feminine elegance and modern modest fashion. Every piece is thoughtfully curated to make you look and feel your best.
+        </p>
+      </div>
+
+      <!-- Core values grid recreating the icon block from the flyer -->
+      <div class="values-grid">
+        <div class="value-card fade-in-scroll" style="--anim-delay: 0.1s">
+          <div class="value-icon-wrapper">
+            <i class="fa-solid fa-ribbon"></i>
+          </div>
+          <h4>Premium Quality</h4>
+          <p>Carefully sourced fabrics and expert tailoring tailored to perfection.</p>
+        </div>
+        <div class="value-card fade-in-scroll" style="--anim-delay: 0.2s">
+          <div class="value-icon-wrapper">
+            <i class="fa-solid fa-shirt"></i>
+          </div>
+          <h4>Trendy Designs</h4>
+          <p>Modern modest styles incorporating global trends and details.</p>
+        </div>
+        <div class="value-card fade-in-scroll" style="--anim-delay: 0.3s">
+          <div class="value-icon-wrapper">
+            <i class="fa-solid fa-heart"></i>
+          </div>
+          <h4>Comfort & Style</h4>
+          <p>Beautiful silhouettes that do not compromise on graceful modesty.</p>
+        </div>
+        <div class="value-card fade-in-scroll" style="--anim-delay: 0.4s">
+          <div class="value-icon-wrapper">
+            <i class="fa-solid fa-truck-ramp-box"></i>
+          </div>
+          <h4>Wholesale Available</h4>
+          <p>Supporting fashion retail partners and small business models.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- 6. COLLECTIONS SHOWCASE (FILTERABLE GRID)                                 -->
+  <!-- ========================================================================= -->
+  <section id="collections">
+    <div class="collections-container">
+      <div class="section-title-area text-center fade-in-scroll">
+        <span class="gold-subtitle">FRESH STYLES, JUST FOR YOU</span>
+        <h3 class="section-title font-playfair">New Arrivals</h3>
+        <div class="gold-divider">
+          <i class="fa-solid fa-circle-dot"></i>
+        </div>
+      </div>
+
+      <!-- Categories Filter Tabs -->
+      <div class="filter-tabs-container fade-in-scroll">
+        <button class="filter-btn active" data-filter="all">All Styles</button>
+        <button class="filter-btn" data-filter="kurtis">Kurtis</button>
+        <button class="filter-btn" data-filter="coords">Co-Ord Sets</button>
+        <button class="filter-btn" data-filter="tunics">Tunics</button>
+        <button class="filter-btn" data-filter="party">Party Wear</button>
+      </div>
+
+      <!-- Product Cards Grid (Populated dynamically by public/app.js) -->
+      <div class="products-grid" id="products-grid-container">
+        <div style="grid-column: 1 / -1; text-align: center; padding: 40px; color: var(--color-navy);">
+          <i class="fa-solid fa-spinner fa-spin" style="font-size: 2rem; margin-bottom: 10px;"></i>
+          <p>Loading Dhièra Collection...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- 7. CONTACT & LOCATION INFO                                                -->
+  <!-- ========================================================================= -->
+  <section id="contact">
+    <div class="contact-container">
+      <div class="contact-card fade-in-scroll">
+        <div class="contact-card-brand">
+          <svg viewBox="0 0 100 100" class="contact-logo-svg">
+            <path d="M28,20 L42,20" fill="none" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M28,80 L42,80" fill="none" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M35,20 L35,80" fill="none" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M35,20 C55,20 70,30 70,50 C70,70 55,80 35,80" fill="none" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M44,32 C50,32 52,35 52,40 C52,42 54,44 55,46 C52,47 53,50 51,51 C53,52 51,54 49,55 C50,57 49,59 47,59 C45,59 43,64 44,70 C45,73 48,76 52,77" fill="none" stroke="#D4AF37" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M22,70 Q25,48 30,28" fill="none" stroke="#D4AF37" stroke-width="1.2" stroke-linecap="round"/>
+            <path d="M24,42 C26,38 29,36 30,39 C29,42 26,44 24,42 Z" fill="#D4AF37"/>
+            <path d="M22,51 C24,47 27,45 28,48 C27,51 24,53 22,51 Z" fill="#D4AF37"/>
+            <path d="M20,60 C21,56 24,54 25,57 C24,60 21,62 20,60 Z" fill="#D4AF37"/>
+            <path d="M26,32 C28,28 31,26 32,29 C31,32 28,34 26,32 Z" fill="#D4AF37"/>
+          </svg>
+          <h3>DHIÈRA</h3>
+          <p class="cursive-subtitle">Thank you for choosing us</p>
+        </div>
+        <div class="contact-details-list">
+          <div class="detail-item">
+            <i class="fa-brands fa-whatsapp text-whatsapp"></i>
+            <div>
+              <h5>Order/Inquiry WhatsApp</h5>
+              <a href="https://wa.me/910000000000" target="_blank">+91 00000 00000</a>
+            </div>
+          </div>
+          <div class="detail-item">
+            <i class="fa-brands fa-instagram text-instagram"></i>
+            <div>
+              <h5>Instagram</h5>
+              <a href="https://www.instagram.com/dhiera.in?igsh=MXVkbHgxY2xyd29iYQ%3D%3D&utm_source=qr" target="_blank">@dhiera.in</a>
+            </div>
+          </div>
+          <div class="detail-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <h5>Address</h5>
+              <p>Surat, Gujarat, India</p>
+            </div>
+          </div>
+          <div class="detail-item">
+            <i class="fa-solid fa-earth-americas"></i>
+            <div>
+              <h5>Shipping Info</h5>
+              <p>Shipping Worldwide</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-card-footer text-center">
+          <p class="font-playfair">"Made with Passion, Worn with Confidence"</p>
+          <div class="small-gold-heart"><i class="fa-solid fa-heart"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- 8. PRODUCT DETAIL DRAWER / OVERLAY PANEL                                  -->
+  <!-- ========================================================================= -->
+  <div id="drawer-overlay"></div>
+  <aside id="product-drawer" class="full-page-drawer">
+    <div class="drawer-close-area">
+      <button class="close-drawer-btn" id="close-drawer-btn" aria-label="Close Product Details">Keep Shopping</button>
+      <div class="drawer-logo-center" style="position: absolute; left: 50%; transform: translateX(-50%); display: flex; align-items: center; gap: 8px;">
+        <span class="header-brand-name" style="font-size: 1.35rem; letter-spacing: 3px; font-weight:600;">DHIÈRA</span>
+      </div>
+    </div>
+    <div class="drawer-content-scroll">
+      <!-- Image magnifier container -->
+      <div class="drawer-img-container">
+        <!-- Main Zoomable Image -->
+        <div class="zoom-lens-container" id="zoom-container">
+          <img src="" alt="Zoomable model view" id="drawer-img" class="zoom-main-img" title="Click to enlarge image">
+          <!-- Zoom Magnifying Glass -->
+          <div class="zoom-lens" id="zoom-lens"></div>
+        </div>
+        <!-- Multi-view Thumbnails (Front, Left, Right) -->
+        <div class="drawer-gallery-thumbnails" id="drawer-gallery-thumbnails">
+          <!-- Renders dynamically -->
+        </div>
+        <!-- Zoom instructions -->
+        <p class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> Hover to inspect. Click the image to view fullscreen.</p>
+      </div>
+
+      <div class="drawer-details">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+          <div>
+            <span class="drawer-cat" id="drawer-cat">Kurtis</span>
+            <h3 class="drawer-title font-playfair" id="drawer-title">Product Name</h3>
+            <p class="drawer-code" id="drawer-code">D.NO. 1001</p>
+          </div>
+          <div id="drawer-stock-badge" style="padding: 5px 12px; border-radius:20px; font-size:0.7rem; font-weight:600; text-transform:uppercase; margin-top:5px;">In Stock</div>
+        </div>
+        
+        <div class="drawer-divider"></div>
+        
+        <div class="drawer-price-section">
+          <span class="drawer-price-label">Price</span>
+          <span class="drawer-price" id="drawer-price">₹1,899</span>
+          <span class="tax-info">inclusive of all taxes</span>
+        </div>
+
+        <div class="drawer-divider"></div>
+
+        <!-- Description block -->
+        <div class="drawer-description">
+          <h5>Product Description</h5>
+          <p id="drawer-desc">Experience sheer comfort combined with classical styling.</p>
+          <ul>
+            <!-- Populated dynamically -->
+          </ul>
+        </div>
+
+        <div class="drawer-divider"></div>
+
+        <!-- Sizing selector -->
+        <div class="size-selector">
+          <h5>Select Size</h5>
+          <div class="size-chips">
+            <button class="size-chip">XS</button>
+            <button class="size-chip active">S</button>
+            <button class="size-chip">M</button>
+            <button class="size-chip">L</button>
+            <button class="size-chip">XL</button>
+            <button class="size-chip">XXL</button>
+          </div>
+        </div>
+
+        <div class="drawer-divider"></div>
+
+        <!-- FULL STACK ORDER ENTRY SUBMISSION FORM -->
+        <div class="checkout-form" style="display:flex; flex-direction:column; gap:12px; margin-bottom: 25px;">
+          <h5 style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; color: var(--color-navy); margin-bottom: 2px;">Delivery Info</h5>
+          <div style="display:flex; gap:10px;">
+            <input type="text" id="cust-name" placeholder="Your Name *" style="width:50%; padding: 12px; border: 1px solid rgba(11,25,44,0.1); border-radius:4px; font-size:0.85rem; background-color: var(--color-cream-light);" required>
+            <input type="tel" id="cust-phone" placeholder="WhatsApp Number *" style="width:50%; padding: 12px; border: 1px solid rgba(11,25,44,0.1); border-radius:4px; font-size:0.85rem; background-color: var(--color-cream-light);" required>
+          </div>
+          <div id="checkout-error" style="color:#D32F2F; font-size:0.75rem; display:none;">Please enter your name and WhatsApp number!</div>
+        </div>
+
+        <!-- Drawer actions -->
+        <div class="drawer-actions">
+          <button id="drawer-submit-order-btn" class="btn btn-wa-buy">
+            <i class="fa-brands fa-whatsapp"></i> Buy via WhatsApp
+          </button>
+          <button class="btn btn-outline-bag" id="add-to-bag-btn">
+            <i class="fa-solid fa-bag-shopping"></i> Add to Bag
+          </button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ========================================================================= -->
+  <!-- SHOPPING CART SLIDE OUT DRAWER                                            -->
+  <!-- ========================================================================= -->
+  <div id="cart-overlay"></div>
+  <aside id="cart-drawer">
+    <div class="cart-header">
+      <h4>Your Shopping Bag</h4>
+      <button id="close-cart-btn" aria-label="Close Bag">&times;</button>
+    </div>
+    <div class="cart-items-container" id="cart-items-list">
+      <!-- Dynamically rendered cart listings -->
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Grand Total</span>
+        <span id="cart-subtotal-price">₹0</span>
+      </div>
+      <p class="cart-shipping-note">Surat, Gujarat • Shipping Worldwide</p>
+      
+      <!-- Checkout fields inside bag drawer -->
+      <div class="cart-checkout-inputs" style="display:flex; flex-direction:column; gap:8px; margin-bottom:15px; margin-top: 15px;">
+        <input type="text" id="cart-cust-name" placeholder="Full Name *" style="padding:10px; border:1px solid #ddd; border-radius:4px; font-size:0.8rem; background-color: var(--color-cream-light);">
+        <input type="tel" id="cart-cust-phone" placeholder="WhatsApp Contact *" style="padding:10px; border:1px solid #ddd; border-radius:4px; font-size:0.8rem; background-color: var(--color-cream-light);">
+        <div id="cart-checkout-error" style="color: #D32F2F; font-size: 0.75rem; display: none;">Name and WhatsApp number are required!</div>
+      </div>
+
+      <button id="cart-checkout-btn" class="btn btn-wa-buy" style="width: 100%;">
+        <i class="fa-brands fa-whatsapp"></i> Checkout via WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <!-- ========================================================================= -->
+  <!-- FULLSCREEN IMAGE LIGHTBOX MODAL                                           -->
+  <!-- ========================================================================= -->
+  <div id="lightbox-modal">
+    <button id="close-lightbox-btn" class="lightbox-close" aria-label="Close Fullscreen">&times;</button>
+    <button id="prev-lightbox-btn" class="lightbox-arrow lightbox-prev" aria-label="Previous View"><i class="fa-solid fa-chevron-left"></i></button>
+    <div class="lightbox-content">
+      <img src="" alt="Model view enlarged" id="lightbox-img">
+      <p id="lightbox-caption" class="lightbox-caption">Front View</p>
+    </div>
+    <button id="next-lightbox-btn" class="lightbox-arrow lightbox-next" aria-label="Next View"><i class="fa-solid fa-chevron-right"></i></button>
+  </div>
+
+  <!-- ========================================================================= -->
+  <!-- 9. FOOTER                                                                 -->
+  <!-- ========================================================================= -->
+  <footer id="main-footer">
+    <div class="footer-container">
+      <div class="footer-brand text-center">
+        <h2>DHIÈRA</h2>
+        <p class="brand-sub">Timeless Elegance • Modern Modesty</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Home</a>
+        <a href="#about">Our Story</a>
+        <a href="#collections">Collections</a>
+        <a href="#contact">Contact Us</a>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Dhièra. All Rights Reserved. Surat, Gujarat.</p>
+        <p class="footer-small">Thank you for supporting small business <i class="fa-solid fa-heart text-gold"></i></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Code -->
+  <script src="app.js"></script>
+</body>
+</html>
